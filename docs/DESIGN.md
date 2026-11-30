@@ -64,7 +64,7 @@ A module can't change surface pages. Selecting a source sets `armed = 1`, and a 
 
 ## Known limitations / ideas
 
-- **No NexGen Rx Control integration yet.** Frequencies come from the buttons or the CSV. Rx Control (in-house, a TCP client to the receiver racks on port 10001) exposes no query interface. Reading its window with UI Automation, or adding a small read-only endpoint to it, are the options recorded in the design doc.
+- **No NexGen Rx Control integration yet.** Frequencies come from the buttons or the CSV. Rx Control (in-house, a TCP client to the receiver racks on port 10001) exposes no query interface. Reading its window with UI Automation, or adding a small read-only endpoint to it, are the two options.
 - The position in the file is an estimate.
 - Only DVB-T is offered. The DTU-215 also does ATSC 8-VSB, QAM and others, and `rf.js` could be extended.
 - A DTAPI-based helper could replace DtPlay to allow retuning without restarting playout and to report live buffer status.

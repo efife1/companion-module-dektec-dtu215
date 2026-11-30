@@ -43,7 +43,7 @@ Then go to **Connections → Add connection** and choose **DekTec DTU-215**. Com
 | **Lowest / highest allowed output level** | Safety limits; buttons outside them are refused (default −50 to −15 dBm) |
 | **Start-up grace period** | How long DtPlay must run without error to count as playing (default 1500 ms) |
 | **Dry run** | Logs the DtPlay command without starting it. Useful for building buttons without the hardware |
-| **Destination CSV file** | Full path to the destination template (section 7) |
+| **Destination CSV file** | Full path to the destination template (section 6) |
 | **Destination slots offered as presets** | How many destination presets to offer (default 32, or more if the CSV is longer) |
 | **Destination output level, bandwidth, spectrum inversion, loop, DVB-T settings** | Modulation used by every destination button |
 
