@@ -1,0 +1,39 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"id": "dektec-dtu215",
+	"name": "DekTec DTU-215",
+	"shortname": "DTU-215",
+	"description": "Play a .ts file out of a DekTec DTU-215 USB modulator (DVB-T) using DekTec DtPlay, with LO conversion for up-converted L-band / microwave receive paths.",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/efife1/companion-module-dektec-dtu215.git",
+	"bugs": "https://github.com/efife1/companion-module-dektec-dtu215/issues",
+	"maintainers": [
+		{
+			"name": "Eric Pfeiffer"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js",
+		"permissions": {
+			"child-process": true,
+			"filesystem": true
+		}
+	},
+	"legacyIds": [],
+	"manufacturer": "DekTec",
+	"products": [
+		"DTU-215"
+	],
+	"keywords": [
+		"DekTec",
+		"DTU-215",
+		"modulator",
+		"DVB-T",
+		"transport stream",
+		"playout"
+	]
+}

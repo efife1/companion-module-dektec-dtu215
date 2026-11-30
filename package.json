@@ -1,0 +1,33 @@
+{
+	"name": "dektec-dtu215",
+	"version": "0.5.3",
+	"description": "Bitfocus Companion module: play a .ts file out of a DekTec DTU-215 modulator via DtPlay",
+	"main": "src/main.js",
+	"type": "commonjs",
+	"scripts": {
+		"test": "node --test test/*.test.js",
+		"package": "companion-module-build",
+		"format": "prettier -w ."
+	},
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/efife1/companion-module-dektec-dtu215.git"
+	},
+	"engines": {
+		"node": "^22.8"
+	},
+	"dependencies": {
+		"@companion-module/base": "~1.12.1"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^2.9.1",
+		"prettier": "^3.6.2"
+	},
+	"prettier": {
+		"useTabs": true,
+		"semi": false,
+		"singleQuote": true,
+		"printWidth": 120
+	}
+}
